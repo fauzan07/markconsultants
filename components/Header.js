@@ -28,7 +28,7 @@ export default function Header() {
       </div>
       <div className={styles.navWrap}>
         <a className={styles.brand} href="#home" aria-label="Mark Consultants home" onClick={closeMenu}>
-          <Image className={styles.brandLogo} src="/images/mark-consultants-logo.png" alt="Mark Consultants" width={180} height={58} priority />
+          <Image className={styles.brandLogo} src="/images/mark-consultants-logo-new.png" alt="Mark Consultants" width={180} height={58} priority />
         </a>
         <button className={styles.menuButton} type="button" onClick={() => setIsOpen((value) => !value)} aria-expanded={isOpen} aria-controls="primary-navigation" aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}>
           {isOpen ? <FiX /> : <FiMenu />}

@@ -156,7 +156,7 @@
 .testimonialCard div span { color: rgba($white, 0.55); }
 .testimonialCard div span::before { margin-right: 12px; content: '·'; }
 
-.faqSection { background: $surface; }
+.faqSection { background: $white; }
 .faqGrid { display: grid; gap: 45px; }
 
 .ctaBanner { position: relative; overflow: hidden; padding: 65px 0; background: $blue; color: $white; }
